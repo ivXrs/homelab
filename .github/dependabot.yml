@@ -1,0 +1,21 @@
+version: 2
+updates:
+  # Bumps requirements.txt. Regenerate requirements.lock in the same PR
+  # (see SECURITY.md), otherwise CI keeps installing the old hashed versions.
+  - package-ecosystem: pip
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: build(deps)
+
+  # Keeps the SHA-pinned actions (and their version comments) up to date.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    commit-message:
+      prefix: ci(deps)
+    groups:
+      actions:
+        patterns: ["*"]
