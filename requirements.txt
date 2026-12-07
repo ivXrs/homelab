@@ -2,5 +2,5 @@ zensical==0.1.2
 
 # Security floors for transitive dependencies (CVE fixes).
 jinja2>=3.1.6
-markdown>=3.8.1
+markdown>=3.11.4
 pymdown-extensions>=11.0.1
